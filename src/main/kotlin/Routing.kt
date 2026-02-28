@@ -44,7 +44,7 @@ fun Application.configureRouting() {
 
     routing {
         get("/") {
-            call.respondText("11S18005 - Abdullah Ubaid")
+            call.respondText("11S23026 - Andre Christian Saragih")
         }
 
         route("/todos") {
